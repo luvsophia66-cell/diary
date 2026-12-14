@@ -137,7 +137,7 @@ const _P='LxJMFldDSglLAE1ODyAAAAAAAAAAAA8eEl1eVlMVW1lDSlA7AgYaA1Y7BAJPAwAADUMSQF
 let NOTES=null;
 function notes(){ if(NOTES) return NOTES; try{ const b=atob(_P), k=new TextEncoder().encode(_K), u=new Uint8Array(b.length); for(let i=0;i<b.length;i++) u[i]=b.charCodeAt(i)^k[i%k.length]; NOTES=JSON.parse(new TextDecoder().decode(u)); }catch(e){ NOTES=[]; } return NOTES; }
 
-const DEF=['오늘 날짜','지금 기분','오늘 하루 가장 하고싶은 것','오늘의 고민과 불안','오늘의 기대되는 일과 감사한 일'];
+const DEF=['오늘 날짜','지금 기분','오늘 하루 가장 하고 싶은 것','오늘의 고민과 불안','오늘의 기대되는 일과 감사한 일'];
 const MAX=8, KR='mjournal.records', KQ='mjournal.questions';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
